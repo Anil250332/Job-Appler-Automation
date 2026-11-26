@@ -1,0 +1,10 @@
+[
+  {
+    "id": "mem_default_1",
+    "key": "preferred_language",
+    "value": "Hindi / English (Hinglish)",
+    "source": "default_preference",
+    "confidence": 1,
+    "createdAt": 1790438448883
+  }
+]

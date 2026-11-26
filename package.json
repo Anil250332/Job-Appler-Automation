@@ -1,0 +1,16 @@
+{
+  "name": "ai-browser-agent-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm run build:backend && npm run build:frontend",
+    "test": "npm run test:unit && npm run test:browser",
+    "pretest": "npm run build",
+    "test:unit": "node backend/node_modules/tsx/dist/cli.mjs --tsconfig frontend/tsconfig.json --test tests/agent.test.ts",
+    "test:browser": "node --test tests/browser.test.cjs"
+  }
+}
