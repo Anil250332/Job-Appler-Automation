@@ -168,3 +168,5 @@ npm run build
 1. **Voice Control**: Click the glowing **Microphone** button, speak *"YouTube kholo"* or *"Search React tutorial"*, and click mic again to execute and hear spoken feedback.
 2. **Autonomous Multi-Step Goal**: In the Command bar, click *"🚀 Autonomous: YouTube & Search React"* or type a custom goal, then click **Run Agent**. Watch the agent open the tab, type in the search bar, verify the results, and mark completion.
 3. **Screen Observation**: Click **"✨ Analyze Screen"** to see Gemini breakdown of visible UI elements and page summaries.
+#   J o b - A p p l e r  
+ 
